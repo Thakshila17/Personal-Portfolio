@@ -1,4 +1,4 @@
-   <!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -177,22 +177,32 @@
           <h2>About Me</h2>
 
           <p>
-            I am a dedicated and responsible <b>final-year</b> Bachelor of
-            Information Technology (BIT) <b>undergraduate</b> at the University
-            of Moratuwa, with a keen interest in technology and its practical
-            applications.
+            I'm a <b>final-year</b> Bachelor of Information Technology (BIT)
+            <b>undergraduate</b> at the University of Moratuwa. I've always
+            enjoyed figuring out how things work, solving problems that help
+            real people, and technology led me to IT.
           </p>
           <br />
           <p>
-            I have developed a foundation in
-            <b
-              >web development, database management, information systems and IT
-              support</b
-            >
-            through my academic studies and university projects. I enjoy
-            exploring new technologies, learning new skills and applying my
-            knowledge to develop practical solutions.
+            My <b>first hands-on experience</b> came as a Trainee ICT Technician
+            at the National Intellectual Property Office, where I spent
+            <b>6 months</b>
+            supporting staff with hardware and software issues. I also digitized
+            and organized hundreds of documents every week in the office's
+            information system, which made records easier for every department
+            to find.
           </p>
+          <br />
+          <p>
+            Alongside my degree, I <b>build web applications</b> with Laravel,
+            MySQL, HTML, CSS and JavaScript. My project GuideMate is a
+            full-stack system that plans one-day trips between attractions on an
+            interactive map, with separate user and admin panels. In 2026, I
+            earned <b>certifications in C# and relational databases</b>, and I'm
+            also exploring UI/UX design, data analysis and cybersecurity through
+            my BIT modules.
+          </p>
+
           <br />
           <p>
             I am <b>looking forward to beginning my professional career</b>,
@@ -304,16 +314,17 @@
             <h3>Core Soft Skills</h3>
 
             <p>
-              Communication · Teamwork<br />
-              Time Management · Problem Solving <br />
-              Adaptability
+              Technical communication <br />
+              Collaboration · Task prioritization<br />
+              Deadline-driven delivery <br />
+              Self-directed learning
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS SECTION -->
+    <!-- ACADEMIC PROJECTS SECTION -->
     <section class="projects-section" id="projects">
       <div class="section-heading">
         <span></span>
@@ -321,30 +332,43 @@
         <span></span>
       </div>
 
+      <p class="projects-intro">
+        A selection of academic and personal projects showcasing my skills in
+        web development, UI design and software development.
+      </p>
+
       <div class="projects-container">
-        <!-- GuideMate Project -->
-        <div class="project-card guidemate">
+        <!-- GUIDEMATE -->
+        <article class="project-card guidemate">
           <div class="project-image">
-            <img src="images/GuideMate-interface.jpg" alt="GuideMate Project" />
-            <span class="project-category">Full-Stack Web App</span>
+            <img
+              src="images/GuideMate-interface.jpg"
+              alt="GuideMate tourist guide system interface"
+              loading="lazy"
+            />
+            <span class="project-category">Full-Stack Web Application</span>
           </div>
 
           <div class="project-content">
+            <div class="project-top"></div>
+
             <h3>GuideMate – One-Day Tourist Guide System</h3>
 
             <p class="project-description">
-              A comprehensive web-based travel planning platform built to help
-              travelers organize seamless one-day trips with interactive map
-              routing and smart attraction discovery.
+              A web-based travel planning platform designed to help travelers
+              discover nearby attractions and organize one-day trips through
+              interactive maps and route planning.
             </p>
 
-            <ul class="project-features">
-              <li>User authentication and registration</li>
-              <li>
-                Attraction search, category filtering and route generation
-              </li>
-              <li>Interactive maps and navigation using OpenStreetMap</li>
-            </ul>
+            <div class="project-highlights">
+              <h4>Key Highlights</h4>
+              <ul>
+                <li>User authentication and registration</li>
+                <li>Attraction search and category filtering</li>
+                <li>Saved places and one-day trip planning</li>
+                <li>Interactive maps and route generation</li>
+              </ul>
+            </div>
 
             <div class="tech-tags">
               <span>HTML</span>
@@ -358,6 +382,146 @@
               <span>Leaflet</span>
             </div>
 
+            <!-- EXPANDABLE PROJECT DETAILS -->
+            <details class="project-details">
+              <summary>
+                <span class="details-open">View Project Details</span>
+                <span class="details-close">Close Project Details</span>
+                <span class="details-arrow">↓</span>
+              </summary>
+
+              <div class="details-content">
+                <div class="details-section">
+                  <h4>01. Project Overview</h4>
+                  <p>
+                    GuideMate is a one-day tourist guide system developed to
+                    support travelers in discovering attractions and planning
+                    visits within their local area. The system combines
+                    attraction discovery, saved places, interactive maps and
+                    route planning in one platform.
+                  </p>
+                </div>
+
+                <div class="details-section">
+                  <h4>02. Problem Statement</h4>
+                  <p>
+                    Travelers may find it difficult to identify nearby
+                    attractions and organize multiple destinations into a
+                    convenient one-day trip. GuideMate aims to simplify this
+                    process through a centralized web-based platform.
+                  </p>
+                </div>
+
+                <div class="details-section">
+                  <h4>03. Main Features</h4>
+
+                  <div class="feature-grid">
+                    <div class="feature-item">
+                      <i class="fa-solid fa-user-lock"></i>
+                      <h5>User Authentication</h5>
+                      <p>User registration and login functionality.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-map-location-dot"></i>
+                      <h5>Attraction Discovery</h5>
+                      <p>Search attractions and filter them by category.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-bookmark"></i>
+                      <h5>Saved Places</h5>
+                      <p>Save attractions for future visits.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-route"></i>
+                      <h5>Trip Planning</h5>
+                      <p>Plan one-day visits and generate routes.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-map"></i>
+                      <h5>Interactive Maps</h5>
+                      <p>Explore locations using OpenStreetMap and Leaflet.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- GUIDEMATE SCREENSHOTS -->
+                <div class="details-section">
+                  <h4>04. Application Screenshots</h4>
+                  <p class="gallery-description">
+                    A visual overview of the GuideMate application.
+                  </p>
+
+                  <div class="project-gallery">
+                    <figure>
+                      <img
+                        src="images/guidemate/home.png"
+                        alt="GuideMate home page"
+                        loading="lazy"
+                      />
+                      <figcaption>Home Page</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img
+                        src="images/guidemate/attractions.png"
+                        alt="GuideMate attraction discovery page"
+                        loading="lazy"
+                      />
+                      <figcaption>Explore Attractions</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img
+                        src="images/guidemate/map.png"
+                        alt="GuideMate interactive map"
+                        loading="lazy"
+                      />
+                      <figcaption>Interactive Map</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img
+                        src="images/guidemate/route.png"
+                        alt="GuideMate route planning page"
+                        loading="lazy"
+                      />
+                      <figcaption>Route Planning</figcaption>
+                    </figure>
+                  </div>
+                </div>
+
+                <div class="details-section">
+                  <h4>05. Technologies Used</h4>
+                  <div class="tech-tags detail-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Bootstrap</span>
+                    <span>PHP</span>
+                    <span>Laravel</span>
+                    <span>MySQL</span>
+                    <span>OpenStreetMap</span>
+                    <span>Leaflet</span>
+                  </div>
+                </div>
+
+                <div class="details-section">
+                  <h4>06. Learning Outcomes</h4>
+                  <p>
+                    This project provided an opportunity to work with full-stack
+                    web development technologies, database integration, user
+                    authentication, interactive maps and the development of a
+                    complete web application.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <!-- PROJECT LINKS -->
             <div class="project-links">
               <a
                 href="https://github.com/Thakshila17/GuideMate-One-Day-Tourist-Web-System"
@@ -365,47 +529,186 @@
                 rel="noopener noreferrer"
                 class="github-btn"
               >
+                <i class="fa-brands fa-github"></i>
                 GitHub Repository ↗
               </a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Book World Project -->
-        <div class="project-card bookworld">
+        <!-- BOOK WORLD -->
+        <article class="project-card bookworld">
           <div class="project-image">
             <img
               src="images/BookWorld-interface.jpg"
-              alt="Book World Project"
+              alt="Book World bookshop website interface"
+              loading="lazy"
             />
-            <span class="project-category">Responsive Multi-Page UI</span>
+            <span class="project-category">Responsive Multi-Page Website</span>
           </div>
 
           <div class="project-content">
+            <div class="project-top"></div>
+
             <h3>Book World – Bookshop Website</h3>
 
             <p class="project-description">
-              A multi-page, user-friendly, responsive bookshop web application
-              engineered for effortless browsing across diverse literary and
-              stationery collections.
+              A responsive multi-page bookshop website designed to provide an
+              enjoyable browsing experience for books, educational materials,
+              stationery and gift collections.
             </p>
 
-            <ul class="project-features">
-              <li>
-                Multi-page structure with Home, Categories, Testimonials and
-                Contact
-              </li>
-              <li>Dedicated sections for different book categories</li>
-              <li>Responsive desktop and mobile layout</li>
-            </ul>
+            <div class="project-highlights">
+              <h4>Key Highlights</h4>
+              <ul>
+                <li>Multi-page website structure</li>
+                <li>Different book and stationery categories</li>
+                <li>Responsive desktop and mobile layout</li>
+                <li>User-friendly navigation and interface</li>
+              </ul>
+            </div>
 
             <div class="tech-tags">
-              <span>HTML</span>
-              <span>CSS</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
               <span>Responsive Design</span>
               <span>UI/UX</span>
             </div>
 
+            <!-- EXPANDABLE PROJECT DETAILS -->
+            <details class="project-details">
+              <summary>
+                <span class="details-open">View Project Details</span>
+                <span class="details-close">Close Project Details</span>
+                <span class="details-arrow">↓</span>
+              </summary>
+
+              <div class="details-content">
+                <div class="details-section">
+                  <h4>01. Project Overview</h4>
+                  <p>
+                    Book World is a multi-page bookshop website created to
+                    present books and stationery products through an organized
+                    and user-friendly interface. It provides different sections
+                    for browsing collections and exploring the website.
+                  </p>
+                </div>
+
+                <div class="details-section">
+                  <h4>02. Project Objectives</h4>
+                  <p>
+                    The main objective was to create a visually appealing,
+                    easy-to-navigate and responsive website that organizes
+                    different book and stationery collections into dedicated
+                    sections.
+                  </p>
+                </div>
+
+                <div class="details-section">
+                  <h4>03. Main Features</h4>
+
+                  <div class="feature-grid">
+                    <div class="feature-item">
+                      <i class="fa-solid fa-house"></i>
+                      <h5>Home Page</h5>
+                      <p>A welcoming homepage introducing the website.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-book-open"></i>
+                      <h5>Book Categories</h5>
+                      <p>Organized sections for different book collections.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-comments"></i>
+                      <h5>Testimonials</h5>
+                      <p>A dedicated section for customer feedback.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-envelope"></i>
+                      <h5>Contact Page</h5>
+                      <p>A dedicated section for contact information.</p>
+                    </div>
+
+                    <div class="feature-item">
+                      <i class="fa-solid fa-mobile-screen"></i>
+                      <h5>Responsive Design</h5>
+                      <p>Layouts adapted for desktop and mobile screens.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- BOOK WORLD SCREENSHOTS -->
+                <div class="details-section">
+                  <h4>04. Website Screenshots</h4>
+                  <p class="gallery-description">
+                    A visual overview of the Book World website.
+                  </p>
+
+                  <div class="project-gallery">
+                    <figure>
+                      <img
+                        src="images/bookworld/home.png"
+                        alt="Book World homepage"
+                        loading="lazy"
+                      />
+                      <figcaption>Home Page</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img
+                        src="images/bookworld/categories.png"
+                        alt="Book World book categories"
+                        loading="lazy"
+                      />
+                      <figcaption>Book Categories</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img
+                        src="images/bookworld/testimonials.png"
+                        alt="Book World testimonials section"
+                        loading="lazy"
+                      />
+                      <figcaption>Testimonials</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img
+                        src="images/bookworld/contact.png"
+                        alt="Book World contact page"
+                        loading="lazy"
+                      />
+                      <figcaption>Contact Page</figcaption>
+                    </figure>
+                  </div>
+                </div>
+
+                <div class="details-section">
+                  <h4>05. Technologies Used</h4>
+                  <div class="tech-tags detail-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Responsive Web Design</span>
+                    <span>UI/UX Design</span>
+                  </div>
+                </div>
+
+                <div class="details-section">
+                  <h4>06. Learning Outcomes</h4>
+                  <p>
+                    This project helped develop skills in structuring multi-page
+                    websites, designing responsive layouts, organizing website
+                    content and creating consistent user interfaces using HTML
+                    and CSS.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <!-- PROJECT LINKS -->
             <div class="project-links">
               <a
                 href="https://github.com/Thakshila17/book-world-website"
@@ -413,6 +716,7 @@
                 rel="noopener noreferrer"
                 class="github-btn"
               >
+                <i class="fa-brands fa-github"></i>
                 GitHub Repository ↗
               </a>
 
@@ -426,7 +730,7 @@
               </a>
             </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
@@ -438,7 +742,10 @@
         <h2>My Journey</h2>
         <span></span>
       </div>
-
+      <p class="journey-intro">
+        A glimpse into my academic journey, learning experiences, and personal
+        growth as an Information Technology undergraduate.
+      </p>
       <div class="career-container">
         <!-- PROFESSIONAL EXPERIENCE -->
         <div class="career-column">
@@ -725,24 +1032,3 @@
     <script src="script.js" defer></script>
   </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
