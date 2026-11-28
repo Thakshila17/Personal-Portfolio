@@ -1909,7 +1909,7 @@ html[data-theme="dark"] .details-section h4 {
 
 html[data-theme="dark"] .project-highlights li,
 html[data-theme="dark"] .details-section > p {
-  color: #f8deef;
+  color: #d5c0ce;
 }
 
 html[data-theme="dark"] .project-highlights li::marker {
@@ -2060,10 +2060,6 @@ html[data-theme="dark"] .form-group :is(input, textarea):focus {
 
 html[data-theme="dark"] .form-group :is(input, textarea)::placeholder {
   color: #a98aa0;
-}
-
-html[data-theme="dark"] .nav-links {
-  background: #210820;
 }
 
 /* RESPONSIVE DESIGN */
